@@ -1,4 +1,4 @@
-# Dashboard ejecutivo de puntualidad · Revisión local
+# Dashboard ejecutivo de puntualidad · Publicación y validación
 
 19 de diciembre de 2026 · ISIL · Fundamentos de Ciencia de Datos
 
@@ -14,7 +14,7 @@ El [script 06](../../analysis/06_visualizacion.py) vuelve a generar los PNG. El 
 
 El HTML contiene directamente los resultados ya formateados. No se requiere JSON ni se calculan tasas en JavaScript. La selección de gráfico, navegación y ampliación funcionan con JavaScript nativo. Los estilos usan tarjetas, fondo claro, azul marino y verde petróleo. El mapa ocupa el ancho disponible y conserva una anchura mínima interna de 1 100 píxeles para leer las bases. Se incluyen descripciones alternativas, foco visible, botones y diálogo nativo con cierre.
 
-## Pruebas ejecutadas
+## Pruebas locales previas al despliegue
 
 | Prueba | Resultado |
 |---|---|
@@ -32,10 +32,32 @@ El HTML contiene directamente los resultados ya formateados. No se requiere JSON
 
 ## Ajustes finales antes de publicar
 
-La plantilla identifica a Jesús Enmanuel Delgado Vásquez en el pie y los metadatos, incorpora la consideración ética sobre comparaciones y reserva el espacio de GitHub sin URL. Cuando se confirme el repositorio, sustituir el aviso en el elemento con id repositorio de analysis/web.html y regenerar con el script 07. La interpretación horaria del generador indica una tendencia generalmente creciente entre las 05:00 y las 20:00.
+La plantilla identifica a Jesús Enmanuel Delgado Vásquez en el pie y los metadatos e incorpora la consideración ética sobre comparaciones. En el segundo commit se sustituyó el aviso provisional por el enlace al repositorio. La interpretación horaria indica una tendencia generalmente creciente entre las 05:00 y las 20:00.
 
 Se ejecutó el generador y se verificaron los textos, las ocho tarjetas y la conservación de las cifras del HTML. Se compararon huellas SHA-256 antes y después de 23 archivos de recursos web, visualización, análisis y limpieza. Todas coincidieron. Se repitió la prueba en Chrome por HTTP/1.1 a 1 440, 820, 390 y 320 px de ancho. Los siete recursos respondieron con HTTP 200. Se verificaron anclas, menú móvil, selector de figuras, ampliación y cierre sin excepciones de JavaScript ni desbordamiento general de la página.
 
-## Pendientes y límites
+## Validación manual del sitio publicado
 
-El usuario aprobó la estructura técnica y el contenido del dashboard. Siguen pendientes las pruebas en dispositivos físicos y otros navegadores, y la auditoría completa de accesibilidad. No se volvió a comprobar la disponibilidad de los enlaces externos ni se realizó un despliegue.
+El autor confirmó el despliegue en GitHub Pages y comunicó ocho comprobaciones satisfactorias en la versión pública. La lista recoge su revisión manual.
+
+| Comprobación del autor | Resultado |
+|---|---|
+| Acceso público en una ventana de incógnito | Correcto |
+| Visualización de los indicadores principales | Correcta |
+| Funcionamiento de las cuatro pestañas | Correcto |
+| Carga de los cuatro gráficos | Correcta |
+| Funcionamiento de los botones de ampliación | Correcto |
+| Enlace al repositorio de GitHub | Correcto |
+| Enlaces a las fuentes de datos | Correctos |
+| Visualización de la autoría | Correcta |
+
+## Comprobación automática de cierre
+
+Se hicieron solicitudes HTTPS a los dos enlaces definitivos. Ambos devolvieron HTTP 200 y conservaron la dirección indicada.
+
+- [Repositorio en GitHub](https://github.com/jedel29/flight-delay-analysis)
+- [Dashboard en GitHub Pages](https://jedel29.github.io/flight-delay-analysis/)
+
+Esta prueba confirma la disponibilidad en el momento del cierre. La interacción con el sitio público y la comprobación de sus enlaces a fuentes corresponden al autor. Las pruebas automatizadas de Chrome descritas arriba se ejecutaron previamente sobre el servidor local.
+
+**Cierre técnico autorizado.** La validación no cubre de forma exhaustiva todos los dispositivos y navegadores ni constituye una auditoría completa de accesibilidad.

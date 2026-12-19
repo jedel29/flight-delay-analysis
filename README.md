@@ -11,7 +11,7 @@ Se conservaron 5 819 079 vuelos programados. De los 5 729 195 evaluables, el 18,
 ## Consultar el dashboard
 
 - [Repositorio público en GitHub](https://github.com/jedel29/flight-delay-analysis)
-- [Dashboard en GitHub Pages](https://jedel29.github.io/flight-delay-analysis/) · **Pendiente de activación**. Esta es la URL prevista.
+- [Dashboard en GitHub Pages](https://jedel29.github.io/flight-delay-analysis/) · **Publicado y validado**.
 
 Para consultar la [página estática](docs/index.html) localmente, ejecutar la siguiente orden en PowerShell desde la raíz del proyecto con Python 3.13 instalado. No se requiere descargar datos ni instalar librerías.
 
@@ -40,7 +40,7 @@ Abrir [el dashboard local](http://127.0.0.1:8000/) y detener el servidor con Ctr
 | [outputs/analisis/](outputs/analisis/) | Tablas agregadas, sensibilidad e informe de resultados |
 | [outputs/visualizaciones/](outputs/visualizaciones/) | Cuatro PNG a 300 DPI e interpretación |
 | [outputs/web/](outputs/web/) | Pruebas y limitaciones del dashboard |
-| [docs/](docs/) | Sitio autónomo para la futura publicación |
+| [docs/](docs/) | Sitio estático publicado en GitHub Pages |
 | `data/raw/` y `data/clean/` | Archivos locales descargados o generados al ejecutar el flujo, excluidos de Git |
 
 La [especificación](especificacion.md), el [plan inicial](plan_obtencion.md) y la [memoria de decisiones y uso de IA](memory.md) documentan la evolución del proyecto. Los informes describen las ejecuciones verificadas y se revisan por separado tras regenerar las tablas.
@@ -90,4 +90,4 @@ Ejecutar en orden, sin la opción de optimización de Python para mantener activ
 
 ## Estado de publicación
 
-El repositorio está publicado en GitHub en la rama `main`. GitHub Pages sigue pendiente de activación desde `docs/`. Los enlaces internos y los recursos utilizan rutas relativas. El pie del dashboard enlaza al repositorio desde la plantilla original.
+La implementación técnica está concluida. El autor validó manualmente el dashboard público en ocho comprobaciones, incluido el acceso en incógnito. En el cierre se verificó por separado que el repositorio y el dashboard respondían con HTTP 200. El [reporte web](outputs/web/reporte_web.md) distingue las pruebas locales, la comprobación de disponibilidad y la validación pública del autor.

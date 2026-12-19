@@ -1,5 +1,7 @@
 # Memoria del proyecto
 
+**Estado final: implementación técnica concluida.** El autor aprobó el dashboard, confirmó la publicación y autorizó el cierre técnico. Las entradas cronológicas conservan las decisiones de cada etapa. La síntesis final distingue los aportes de Codex, la revisión humana y las verificaciones.
+
 ## 19 de diciembre de 2026 · Propuesta documental
 
 El usuario definió la pregunta, destinatario, decisión operativa, tres comparaciones, umbral inicial de 15 minutos inclusive y tratamiento separado de cancelaciones. Se mantiene Kaggle para 2015. Herramientas previstas en AGENTS.md.
@@ -13,7 +15,7 @@ El usuario revisó y aprobó los cinco Markdown iniciales. Se conservan la pregu
 | Obtención | ZIP, CRC, verificación de originales e inventario | Completada el 19 de diciembre de 2026 |
 | Calidad | Exploración, homologación, limpieza y relectura | Completadas. Véase el reporte de limpieza |
 | Análisis y gráficos | Estadísticas, tablas, controles y cuatro PNG | Aprobados por el usuario |
-| Publicación | Reproducir análisis y comprobar página pública de GitHub Pages | Pendiente |
+| Publicación | GitHub y GitHub Pages | Publicados. Ocho comprobaciones manuales satisfactorias del autor |
 
 ## Registro de IA
 
@@ -69,12 +71,58 @@ El usuario aprobó visualmente el dashboard completo. La web se conserva intacta
 - El script 01 incorpora la descarga del ZIP mensual de BTS. Se probó --descargar en un directorio temporal vacío. Las dos descargas HTTPS mediante curl.exe con TLS de Windows coincidieron con las huellas registradas, pasaron CRC y se verificaron los tres CSV extraídos. La comprobación sin descarga también pasó sobre las copias existentes.
 - Se contrastaron las importaciones y las 18 versiones de requirements.txt con el entorno y se ejecutó pip check sin conflictos. Se mantuvo el archivo de requisitos. La reproducción completa está documentada para Windows. No se repitieron los cálculos ni se regeneraron las figuras.
 - Git evaluó las exclusiones mediante metadatos temporales aislados. Resultaron 50 archivos candidatos, incluidos los siete de docs/. Se comprobaron rutas relativas, anclas y recursos del sitio. La revisión de textos, nombres y metadatos PNG no detectó credenciales, rutas privadas ni datos personales innecesarios. La autoría solicitada es pública. Las huellas de data/, outputs/ y docs/ permanecieron iguales.
-- Quedan pendientes la aprobación del inventario, la elección de licencia para código y textos propios si se desea otorgar una, la URL real y la autorización para publicar. La disponibilidad de GitHub Pages no puede verificarse hasta un despliegue autorizado.
+- En esta etapa se dejó la publicación sujeta a aprobación. El usuario decidió no añadir una licencia para el código y los textos propios en la publicación inicial.
 
 ## Publicación inicial y enlaces del proyecto
 
 El usuario aprobó el inventario de 50 archivos. El primer commit [9615cd2](https://github.com/jedel29/flight-delay-analysis/commit/9615cd259f7bb5128bb1b26d8a3e45bd35cf93d6) se publicó en main tras completar la autenticación. Se confirmó la igualdad de los identificadores local y remoto, los 50 archivos y el directorio limpio.
 
-Se incorporó el [repositorio público](https://github.com/jedel29/flight-delay-analysis) al pie de la plantilla y se documentó en README junto con la [URL prevista del dashboard](https://jedel29.github.io/flight-delay-analysis/). GitHub Pages sigue pendiente de activación.
+El segundo commit [2207e0a](https://github.com/jedel29/flight-delay-analysis/commit/2207e0af3ddcc2a440d39a2c729954ddedc4fda0) incorporó el enlace del repositorio al pie del dashboard y documentó las dos URL en el README antes de activar GitHub Pages.
 
 Codex ajustó el generador para omitir copias de imágenes idénticas. Solo ejecutó la etapa 07. La comparación con el primer commit confirmó que el enlace es el único cambio en el HTML. Las cuatro imágenes coinciden con sus originales. Se verificaron en Chrome por HTTP local las ocho tarjetas, el menú, los gráficos, su ampliación y la adaptación a 1 440, 820, 390 y 320 píxeles. No se repitieron los cálculos.
+
+## Cierre técnico y validación pública
+
+- [Repositorio público](https://github.com/jedel29/flight-delay-analysis)
+- [Dashboard publicado](https://jedel29.github.io/flight-delay-analysis/)
+
+**Revisión manual del autor.** El usuario confirmó que pudo entrar en incógnito, visualizar los indicadores, usar las cuatro pestañas, cargar los cuatro gráficos, ampliar las imágenes, acceder al repositorio, abrir las fuentes de datos y comprobar la autoría. Las ocho pruebas fueron satisfactorias. El [reporte web](outputs/web/reporte_web.md) registra cada una.
+
+**Verificación automática del cierre.** Los dos enlaces definitivos devolvieron HTTP 200. Se compararon las huellas SHA-256 de los seis archivos locales de datos con el registro anterior. Git permitió contrastar los scripts, resultados, gráficos y sitio con el segundo commit. La actualización se limitó a README.md, memory.md y outputs/web/reporte_web.md. No se descargaron datos ni se repitieron los procesos de cálculo o generación.
+
+## Aporte de inteligencia artificial y decisiones del autor
+
+El autor definió el problema operativo, la pregunta, el destinatario, el periodo, la fuente propuesta y el criterio de 15 minutos. También solicitó separar las cancelaciones, revisar las bases, preservar los originales y evaluar cinco escenarios. Codex asistió en la planificación, programación, comprobación, interpretación y documentación. El autor revisó y aprobó los resultados por etapas y realizó la validación pública.
+
+### Propuestas aceptadas
+
+| Aporte de Codex | Decisión y evidencia |
+|---|---|
+| Definir bases explícitas y agrupar por hora local programada | El autor aprobó las definiciones. Se contrastaron estados, atrasos de 14 y 15 minutos y totales por grupo. Las cancelaciones se excluyen del indicador de retraso y se conservan para su propia tasa. |
+| Usar bloques, Parquet y columnas derivadas | Se conservaron las 5 819 079 filas y las 31 columnas originales. La relectura y 324 conciliaciones por mes, compañía y estado respaldan la transformación. |
+| Validar octubre con información histórica del BTS | El usuario autorizó la fuente complementaria y aprobó las 307 equivalencias. La unión uno a uno verificó ambos extremos de los 486 165 vuelos del mes. |
+| Describir las dos poblaciones con desviación poblacional y cuantiles globales | Se contrastaron los totales, las sumas de minutos y los seis CSV. Los promedios de evaluables y de retrasados se mantienen separados. |
+| Adoptar 5 000 evaluables solo en la clasificación de aeropuertos | Tras comparar cinco escenarios, el autor aprobó el mínimo recomendado. Conserva 120 orígenes y el 94,13 % de los evaluables, con los mismos diez primeros que el corte de 10 000. |
+| Generar una web estática a partir de CSV y PNG | Se cotejaron ocho tarjetas y cuatro imágenes con sus fuentes. Las pruebas previas en Chrome local cubrieron cuatro anchos. El usuario aprobó diseño, interpretación y contenido. |
+
+### Propuestas modificadas y correcciones
+
+- El autor amplió el plan descriptivo inicial con mínimo, máximo y desviación estándar. También pidió reemplazar el histograma previsto por un mapa de calor con bases visibles y una cautela sobre volúmenes reducidos.
+- El cruce inicial de vuelos de octubre dejaba cuatro filas con claves repetidas. Codex incorporó la distancia exacta tras comprobar que la hora de llegada aún dejaba una colisión. El cruce final verificó los códigos sin usarlos para emparejar los vuelos.
+- El autor pidió precisar la tendencia horaria como generalmente creciente, incorporar una consideración ética explícita y mostrar la autoría. Se verificó la conservación de cifras al regenerar la página.
+- Codex corrigió un recuento auxiliar erróneo de cancelaciones con demora de 15 minutos o más. Dos lecturas independientes confirmaron 2 054 en lugar de 2 073. La corrección no cambió la tasa de retrasos porque los cancelados nunca integraron su base.
+
+### Alternativas descartadas o no adoptadas
+
+- No se sustituyó Kaggle por los doce archivos mensuales del BTS. La descarga original resultó accesible y el BTS se utilizó solo para la validación histórica de octubre.
+- Se descartaron las claves de emparejamiento que no identificaban un vuelo único. El autor exigió equivalencias documentadas y prohibió las asignaciones por similitud. Se mantuvo octubre completo.
+- Los demás mínimos quedaron como escenarios de sensibilidad. No se trasladó el mínimo anual al mapa por hora ni se añadió otro corte. No se excluyeron los adelantos ni los casos extremos por su magnitud.
+- El histograma quedó fuera de la entrega final. La opción de usar un JSON adicional para el dashboard resultó innecesaria al integrar los resultados mediante Python.
+
+### Incidencias técnicas y límites de la evidencia
+
+Se resolvieron la consulta de memoria bloqueada mediante la API de Windows, los problemas de certificados mediante curl con validación TLS y las incompatibilidades de tipos anulables mediante máscaras explícitas. El servidor local con HTTP/1.1 permitió completar las pruebas de imágenes. Se corrigió la propiedad del directorio Git local y el primer envío se completó tras la autenticación del usuario, sin duplicar el commit.
+
+Persisten cautelas sobre las bases pequeñas, los registros horarios 2400, seis duraciones programadas ausentes y la discrepancia del vuelo cancelado NK 1012. Los datos describen 2015. Las diferencias no permiten atribuir causalidad o responsabilidad ni extrapolar el desempeño actual. Los controles técnicos no sustituyen la revisión crítica del autor.
+
+**Entregables pendientes fuera del cierre técnico.** El informe académico y el guion del video quedan para una etapa posterior.
