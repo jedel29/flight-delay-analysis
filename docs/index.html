@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Jesús Enmanuel Delgado Vásquez">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retrasos de vuelos comerciales en Estados Unidos · ISIL</title>
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="icon" href="data:,">
+<script defer src="assets/js/main.js"></script>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="plane" viewBox="0 0 24 24"><path d="M2 13l1-2 7 1 8-8q4-3 3 1l-6 9 1 7-2 1-4-6-5 2-2-1 3-3z"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="percent" viewBox="0 0 24 24"><circle cx="7" cy="7" r="3"/><circle cx="17" cy="17" r="3"/><path d="M4 20 20 4"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6m0-6-6 6"/></symbol>
+<symbol id="time" viewBox="0 0 24 24"><circle cx="12" cy="14" r="8"/><path d="M9 2h6m-3 0v4m6 2 2-2m-8 8 3-4"/></symbol>
+<symbol id="median" viewBox="0 0 24 24"><path d="M4 17V8m4 11V5m4 17V2m4 16V6m4 10V9"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6M4 4l6 6m4 4 6 6"/></symbol>
+</svg>
+<a class="skip" href="#resumen">Ir al resumen</a>
+<header><div class="wrap bar">
+<a class="brand" href="#inicio"><svg aria-hidden="true"><use href="#plane"/></svg>ISIL <span>Operaciones aéreas</span></a>
+<button class="menu" aria-expanded="false" aria-controls="nav">Menú ☰</button>
+<nav id="nav" aria-label="Secciones"><a href="#resumen">Resumen</a><a href="#resultados">Resultados</a><a href="#conclusiones">Conclusiones</a><a href="#metodo">Metodología</a></nav>
+</div></header>
+<main id="inicio">
+<section class="hero"><div class="wrap">
+<div><div class="tag">Informe ejecutivo &nbsp; / &nbsp; Estados Unidos &nbsp; · &nbsp; 2015</div>
+<h1>Retrasos de vuelos comerciales</h1>
+<p>Puntualidad de las salidas domésticas por aerolínea, aeropuerto y hora local para orientar la planificación operativa.</p>
+<div class="course">ISIL &nbsp; / &nbsp; Fundamentos de Ciencia de Datos</div></div>
+<svg class="sky" aria-hidden="true" viewBox="0 0 520 270">
+<defs><pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#6bd6d0" opacity=".63"/></pattern>
+<g id="point"><circle r="10" fill="#57dfca" opacity=".24"/><circle r="4" fill="#a2ffeb"/></g></defs>
+<path fill="url(#dots)" d="M53 12l17 9 4 13 7-18 93 20 125 4 6-8 14 8 23 2-25 15 18 4 27-7 15 10-19 3-8 30 11 8 3-29 9-4 9 22-5 14 17-5 10-16 12-1 14-18 37-8 9-29 9 3 9 21-20 17-3 15 8 4-22 6-12 23-8 20-2 19-35 26-15 16 9 25 9 17-6 15-13-8-14-32-13 2-13-7-17 1-16 5-27-4-33 17-1 22-17-5-23-30-13 11-21-19-30-4-5 9-46-7-37-25-28-4-6-15-16-10-15-33 2-14-9-32 17-46z"/>
+<g fill="none" stroke="#7ee6d8" stroke-width="1.5" opacity=".85">
+<path d="M63 153 Q180 16 348 97 T455 92" stroke-dasharray="5 5"/>
+<path d="M245 197 Q332 128 410 233M63 153 Q142 122 245 197M348 97 Q310 171 410 233" opacity=".55"/>
+<path d="M63 153 Q292 236 455 92" stroke-width="2.3"/></g>
+<use href="#point" x="63" y="153"/><use href="#point" x="455" y="92"/><use href="#point" x="348" y="97"/><use href="#point" x="245" y="197"/><use href="#point" x="410" y="233"/>
+<path transform="translate(351 156) rotate(-24) scale(.75)" fill="white" d="M58 0Q55-6 42-7H14L-16-48H-26L-13-7-44-5-55-19H-61L-56 0-61 19H-55L-44 5-13 7-26 48H-16L14 7H42Q55 6 58 0"/></svg>
+</div></section>
+<div class="wrap">
+<section id="resumen"><h2>Indicadores generales</h2><div class="cards"><article><svg aria-hidden="true"><use href="#plane"/></svg><h3>Programados</h3><strong>5.819.079</strong><small>Vuelos previstos</small></article><article><svg aria-hidden="true"><use href="#check"/></svg><h3>Evaluables</h3><strong>5.729.195</strong><small>Salidas con demora válida</small></article><article><svg aria-hidden="true"><use href="#clock"/></svg><h3>Retrasados</h3><strong>1.055.500</strong><small>Salidas con demora ≥ 15 min</small></article><article><svg aria-hidden="true"><use href="#percent"/></svg><h3>Tasa de retrasos</h3><strong>18,42 %</strong><small>Sobre vuelos evaluables</small></article><article><svg aria-hidden="true"><use href="#cross"/></svg><h3>Cancelados</h3><strong>89.884</strong><small>Vuelos que no operaron</small></article><article><svg aria-hidden="true"><use href="#percent"/></svg><h3>Tasa de cancelaciones</h3><strong>1,54 %</strong><small>Sobre vuelos programados</small></article><article><svg aria-hidden="true"><use href="#time"/></svg><h3>Demora promedio</h3><strong>59,62 min</strong><small>Solo vuelos retrasados</small></article><article><svg aria-hidden="true"><use href="#median"/></svg><h3>Mediana de demora</h3><strong>38 min</strong><small>Solo vuelos retrasados</small></article></div></section>
+<section class="purpose"><h2>Pregunta de análisis</h2><p>¿Qué patrones presentan los retrasos de los vuelos comerciales según la aerolínea, el aeropuerto de origen y el horario programado de salida?</p>
+<p>El objetivo es identificar dónde y cuándo se concentran los retrasos para que la gerencia de operaciones de una aerolínea pueda revisar horarios y asignar personal y equipos.</p></section>
+<section id="resultados"><h2>Resultados del análisis</h2><div class="tabs" role="group" aria-label="Elegir gráfico"><button type="button" aria-controls="panel-0" aria-pressed="true">Aerolíneas</button><button type="button" aria-controls="panel-1" aria-pressed="false">Horarios</button><button type="button" aria-controls="panel-2" aria-pressed="false">Aeropuertos</button><button type="button" aria-controls="panel-3" aria-pressed="false">Mapa de calor</button></div><figure id="panel-0" class="chart">
+    <div class="charthead"><h3>¿Qué aerolíneas tuvieron mayor proporción de salidas retrasadas?</h3><a class="expand" href="assets/img/01_retrasos_aerolineas.png"><svg aria-hidden="true"><use href="#expand"/></svg>Ampliar</a></div>
+    <div class="plot" tabindex="0" role="region" aria-label="Aerolíneas"><img src="assets/img/01_retrasos_aerolineas.png" alt="Barras ordenadas por tasa de retrasos, con base por aerolínea y referencia nacional."></div>
+    <figcaption>Spirit registró la mayor tasa (27,35 %) y Hawaiian la menor (7,33 %). United alcanzó el 23,63 %, con 120.336 vuelos afectados frente a los 31.554 de Spirit.</figcaption></figure><figure id="panel-1" class="chart">
+    <div class="charthead"><h3>¿A qué hora fue más frecuente salir con retraso?</h3><a class="expand" href="assets/img/02_retrasos_horarios.png"><svg aria-hidden="true"><use href="#expand"/></svg>Ampliar</a></div>
+    <div class="plot" tabindex="0" role="region" aria-label="Horarios"><img src="assets/img/02_retrasos_horarios.png" alt="Evolución de la tasa por hora local programada de salida en el aeropuerto de origen."></div>
+    <figcaption>La tasa de retrasos mostró una tendencia generalmente creciente entre las 05:00 (5,85 %) y las 20:00 (27,82 %). La mayor cantidad de retrasos se registró a las 17:00, con 94.390 salidas afectadas.</figcaption></figure><figure id="panel-2" class="chart">
+    <div class="charthead"><h3>¿Qué aeropuertos encabezaron la clasificación de retrasos?</h3><a class="expand" href="assets/img/03_retrasos_aeropuertos.png"><svg aria-hidden="true"><use href="#expand"/></svg>Ampliar</a></div>
+    <div class="plot" tabindex="0" role="region" aria-label="Aeropuertos"><img src="assets/img/03_retrasos_aeropuertos.png" alt="Diez orígenes con mayor tasa entre los que cumplen el volumen mínimo anual."></div>
+    <figcaption>Baltimore (BWI) ocupó el primer lugar con 24,04 % y 22.244 salidas retrasadas. Chicago O’Hare (ORD) registró una tasa menor (23,34 %) y un volumen mayor de retrasos (71.176).</figcaption></figure><figure id="panel-3" class="heat">
+    <div class="charthead"><h3>¿Cómo varió la puntualidad por aeropuerto y hora local?</h3><a class="expand" href="assets/img/04_retrasos_aeropuerto_horario.png"><svg aria-hidden="true"><use href="#expand"/></svg>Ampliar</a></div>
+    <small class="hint">Desliza horizontalmente para ver todas las horas.</small><div class="plot" tabindex="0" role="region" aria-label="Mapa de calor"><img src="assets/img/04_retrasos_aeropuerto_horario.png" alt="Tasa y cantidad de evaluables por hora en los diez orígenes con más vuelos evaluables. Gris indica ausencia de base."></div>
+    <figcaption>Atlanta a las 19:00 registró 6.836 retrasos (21,29 %). Chicago O’Hare a las 20:00 registró 6.269 (29,99 %). En Denver a las 02:00, el 100,00 % corresponde a un único vuelo. Lee la base bajo cada porcentaje.</figcaption></figure></section>
+<section id="conclusiones"><h2>Conclusiones y recomendaciones</h2><p>Para planificar recursos, conviene distinguir tres aspectos de la puntualidad observada en 2015.</p>
+<div class="trio"><article><h3>Frecuencia relativa</h3><p>La mayor tasa se registró a las 20:00 (27,82 %). Revisar por aeropuerto las franjas con mayor proporción de retrasos antes de ajustar la programación.</p></article>
+<article><h3>Volumen afectado</h3><p>A las 17:00 se acumularon 94.390 retrasos. Para dimensionar turnos de apoyo, contrastar el número de salidas afectadas con los recursos disponibles en cada origen.</p></article>
+<article><h3>Duración de la demora</h3><p>Entre los retrasados, la demora media fue de 82,78 minutos a las 05:00 y 58,84 a las 20:00. Incluir la duración al evaluar los tiempos de recuperación.</p></article></div></section>
+<section id="metodo"><h2>Fuente y metodología</h2>
+<div class="method"><article><h3>Datos y preparación</h3><p>El Bureau of Transportation Statistics (BTS) recopiló los registros de vuelos domésticos de EE. UU. de 2015. La copia de Kaggle contiene 5.819.079 filas y 31 columnas. Se validaron fechas, códigos, duplicados, faltantes y horarios. Se conservaron todas las filas y se obtuvieron 37 columnas.</p>
+<p>Los 486.165 vuelos de octubre tenían identificadores numéricos. Se añadieron códigos de origen y destino mediante correspondencias exactas del archivo mensual del BTS, manteniendo los originales.</p></article>
+<article><h3>Definiciones y bases</h3><p>Los programados incluyen cancelaciones. Son evaluables los vuelos no cancelados con demora de salida válida, incluidos los adelantos y los desvíos con salida medible. Cada hora corresponde al horario programado local de origen.</p>
+<p>Un retraso es una demora de salida de al menos 15 minutos. Su tasa divide retrasados entre evaluables. La tasa de cancelaciones divide cancelados entre programados con estado conocido. Ambas se expresan en porcentaje.</p></article>
+<article><h3>Comparación de aeropuertos</h3><p>El mínimo de 5.000 vuelos evaluables incluye 120 aeropuertos y cubre el 94,13 % de los evaluables. Los diez primeros coinciden con el mínimo de 10.000. Solo se aplica a la clasificación por tasa.</p>
+<p>El mapa selecciona los diez orígenes con mayor volumen. No se exige una base mínima por hora. Un porcentaje calculado con pocos vuelos puede variar mucho con un solo caso.</p></article>
+<article><h3>Limitaciones del análisis</h3><p>El análisis descriptivo no identifica causas.</p>
+<p><strong>Consideración ética.</strong> Las comparaciones entre aerolíneas y aeropuertos no deben usarse para atribuir responsabilidades sin considerar factores externos como la meteorología, diferencias operativas como las rutas y la composición de la flota, y el volumen de vuelos de cada grupo.</p>
+<p>Las demoras extremas se conservaron y pueden afectar a las medias. Estos resultados históricos requieren validación con datos recientes antes de tomar decisiones actuales.</p></article></div></section>
+</div></main>
+<footer><div class="wrap"><h2>Fuentes y reproducibilidad</h2>
+<p><a href="https://www.kaggle.com/datasets/usdot/flight-delays">2015 Flight Delays and Cancellations · Kaggle (CC0)</a> · <a href="https://www.transtats.bts.gov/Fields.asp?gnoyr_VQ=FGJ">Diccionario oficial del BTS</a> · <a href="#metodo">Metodología</a></p>
+<p>Python y Pandas procesaron los datos. Matplotlib generó las figuras. El README del proyecto flight-delay-analysis documenta el entorno y la ejecución de los scripts de las etapas 01 a 07.</p>
+<p>Autor del proyecto · Jesús Enmanuel Delgado Vásquez</p>
+<p id="repositorio">Repositorio de GitHub · Enlace pendiente de publicación</p>
+<small>ISIL · Fundamentos de Ciencia de Datos · Evaluación final</small></div></footer>
+<dialog aria-label="Gráfico ampliado"><div class="controls"><button id="zoom">Aumentar</button><button id="close">Cerrar ×</button></div><div class="viewer" tabindex="0"><img alt=""></div></dialog>
+</body></html>

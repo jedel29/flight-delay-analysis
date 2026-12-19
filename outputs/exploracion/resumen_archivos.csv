@@ -1,0 +1,4 @@
+archivo,filas,columnas,bytes,bytes_memoria_estimada
+airlines,14,2,359,1817
+airports,322,7,23867,132617
+flights,5819079,31,592406591,8733286090
