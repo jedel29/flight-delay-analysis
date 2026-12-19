@@ -70,3 +70,11 @@ El usuario aprobó visualmente el dashboard completo. La web se conserva intacta
 - Se contrastaron las importaciones y las 18 versiones de requirements.txt con el entorno y se ejecutó pip check sin conflictos. Se mantuvo el archivo de requisitos. La reproducción completa está documentada para Windows. No se repitieron los cálculos ni se regeneraron las figuras.
 - Git evaluó las exclusiones mediante metadatos temporales aislados. Resultaron 50 archivos candidatos, incluidos los siete de docs/. Se comprobaron rutas relativas, anclas y recursos del sitio. La revisión de textos, nombres y metadatos PNG no detectó credenciales, rutas privadas ni datos personales innecesarios. La autoría solicitada es pública. Las huellas de data/, outputs/ y docs/ permanecieron iguales.
 - Quedan pendientes la aprobación del inventario, la elección de licencia para código y textos propios si se desea otorgar una, la URL real y la autorización para publicar. La disponibilidad de GitHub Pages no puede verificarse hasta un despliegue autorizado.
+
+## Publicación inicial y enlaces del proyecto
+
+El usuario aprobó el inventario de 50 archivos. El primer commit [9615cd2](https://github.com/jedel29/flight-delay-analysis/commit/9615cd259f7bb5128bb1b26d8a3e45bd35cf93d6) se publicó en main tras completar la autenticación. Se confirmó la igualdad de los identificadores local y remoto, los 50 archivos y el directorio limpio.
+
+Se incorporó el [repositorio público](https://github.com/jedel29/flight-delay-analysis) al pie de la plantilla y se documentó en README junto con la [URL prevista del dashboard](https://jedel29.github.io/flight-delay-analysis/). GitHub Pages sigue pendiente de activación.
+
+Codex ajustó el generador para omitir copias de imágenes idénticas. Solo ejecutó la etapa 07. La comparación con el primer commit confirmó que el enlace es el único cambio en el HTML. Las cuatro imágenes coinciden con sus originales. Se verificaron en Chrome por HTTP local las ocho tarjetas, el menú, los gráficos, su ampliación y la adaptación a 1 440, 820, 390 y 320 píxeles. No se repitieron los cálculos.

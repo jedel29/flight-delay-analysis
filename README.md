@@ -10,7 +10,10 @@ Se conservaron 5 819 079 vuelos programados. De los 5 729 195 evaluables, el 18,
 
 ## Consultar el dashboard
 
-La [página estática](docs/index.html) está aprobada para revisión local y preparada para GitHub Pages. Todavía no hay una URL pública. Desde la raíz del proyecto, con Python 3.13 instalado, basta con ejecutar en PowerShell lo siguiente para consultar la copia incluida, sin descargar datos ni instalar librerías.
+- [Repositorio público en GitHub](https://github.com/jedel29/flight-delay-analysis)
+- [Dashboard en GitHub Pages](https://jedel29.github.io/flight-delay-analysis/) · **Pendiente de activación**. Esta es la URL prevista.
+
+Para consultar la [página estática](docs/index.html) localmente, ejecutar la siguiente orden en PowerShell desde la raíz del proyecto con Python 3.13 instalado. No se requiere descargar datos ni instalar librerías.
 
 ```powershell
 python -m http.server 8000 --protocol HTTP/1.1 --bind 127.0.0.1 --directory docs
@@ -87,4 +90,4 @@ Ejecutar en orden, sin la opción de optimización de Python para mantener activ
 
 ## Estado de publicación
 
-El directorio previsto para GitHub Pages es `docs/`. Los enlaces de navegación y recursos se resuelven de forma relativa. El espacio del repositorio permanece sin enlace hasta disponer de una URL confirmada. El proyecto no se ha publicado.
+El repositorio está publicado en GitHub en la rama `main`. GitHub Pages sigue pendiente de activación desde `docs/`. Los enlaces internos y los recursos utilizan rutas relativas. El pie del dashboard enlaza al repositorio desde la plantilla original.

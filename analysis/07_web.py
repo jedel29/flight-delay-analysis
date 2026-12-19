@@ -63,7 +63,8 @@ tabs,figures = [],[]
 for i,(label,stem,q,alt,story) in enumerate(charts):
     name = stem+'.png'
     src = out/'visualizaciones'/name
-    shutil.copyfile(src,images/name)
+    if not (images/name).exists() or src.read_bytes() != (images/name).read_bytes():
+        shutil.copyfile(src,images/name)
     assert src.read_bytes()==(images/name).read_bytes()
     tabs.append(f'<button type="button" aria-controls="panel-{i}" aria-pressed="{str(i==0).lower()}">{label}</button>')
     hint = '<small class="hint">Desliza horizontalmente para ver todas las horas.</small>' if i==3 else ''
